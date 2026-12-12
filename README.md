@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/next/public/assets/syntax-pixel-banner-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/next/public/assets/syntax-pixel-banner-light.png" />
-    <img alt="Syntax Course" src="https://raw.githubusercontent.com/syntax-platform/syntax/next/public/assets/syntax-pixel-banner-light.png" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-light.png" />
+    <img alt="Syntax Course" src="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-light.png" width="100%" />
   </picture>
 </p>
 
@@ -11,9 +11,9 @@
 <p align="center">The first home of the Syntax course core. It now lives inside the Syntax repository.</p>
 
 > [!IMPORTANT]
-> **This repository is retired.** The course core moved into [`packages/course`](https://github.com/syntax-platform/syntax/tree/next/packages/course) in the Syntax repository, where it keeps growing. This copy stopped on 2026-12-11 and will be archived. Open issues and pull requests on [syntax-platform/syntax](https://github.com/syntax-platform/syntax).
+> **Retired.** The course core moved into [`packages/course`](https://github.com/syntax-platform/syntax/tree/main/packages/course) in the Syntax repository, where it keeps growing. This copy stopped on 2026-12-11; the repository will be archived and kept read-only. Open issues and pull requests on [syntax-platform/syntax](https://github.com/syntax-platform/syntax).
 
-## What Is Here
+## What It Was
 
 The course core as it was on 2026-12-11: one shared idea of what a course is, written in TypeScript.
 
